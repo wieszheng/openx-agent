@@ -1,0 +1,12 @@
+[project]
+name = "openx-agent"
+version = "0.1.0"
+description = "A minimal ReAct agent framework with a Claude-Code-like terminal UI"
+requires-python = ">=3.13"
+dependencies = [
+    "openai>=2.43.0",
+    "playwright>=1.60.0",
+    "prompt-toolkit>=3.0.52",
+    "python-dotenv>=1.2.2",
+    "rich>=15.0.0",
+]

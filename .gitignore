@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# 虚拟环境
+.venv/
+venv/
+
+# 环境变量与密钥（含 API key，禁止提交）
+.env
+.env.*
+!.env.example
+
+# IDE
+.idea/
+.vscode/
+
+# 操作系统
+.DS_Store
